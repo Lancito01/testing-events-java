@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "testing-events",
+  "version": "${version}",
+  "name": "testing-events",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/testing-events/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "andymods.testingEvents.client.TestingEventsDataGenerator"
+    ],
+    "main": [
+      "andymods.testingEvents.TestingEvents"
+    ],
+    "client": [
+      "andymods.testingEvents.client.TestingEventsClient"
+    ]
+  },
+  "mixins": [
+    "testing-events.mixins.json",
+    {
+      "config": "testing-events.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

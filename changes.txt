@@ -1,0 +1,13 @@
+- zombies
+    - baby
+- drowned
+    - air
+- skeletons
+- bogged
+- creepers
+- spiders
+- endermen
+- block breaking
+    - silverfish 0.1%
+    - wither 0.01%
+- slime
