@@ -6,6 +6,5 @@ public class TestingEventsClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-
     }
 }
